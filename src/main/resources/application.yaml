@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: database-basic-auth-3.4.12
+  datasource:
+    url: jdbc:postgresql://localhost:5432/basicauth1
+    username: postgres
+    password: 1234
+  jpa:
+    hibernate:
+      ddl-auto: create
+      show-sql: true
